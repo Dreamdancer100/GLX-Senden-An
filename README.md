@@ -56,6 +56,52 @@ Settings can be exported and imported, practical for a new installation or anoth
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 What's inside
+
+As of version **0.1.5**.
+
+### 🖼️ Sending a picture
+
+- 🖱️ Right-click a picture in the browser → **"Senden an <display name>"**. You choose the display name yourself (e.g. "GLX-Cloud"), the default is "Nextcloud".
+- 🪟 A small **send window** opens:
+  - 📂 Browse the folders of your Nextcloud, **↑** goes one level up, **/** goes to the top folder
+  - ✏️ Change the **file name** before sending
+  - 📤 "Send" puts the picture into the folder that is currently open
+- ⚠️ If the file already exists there, the window asks: **Overwrite**, **Save as new** (with a running number, e.g. `bild (1).jpg`) or **Cancel**.
+- 🔔 A **notification** shows where the picture ended up ("Gespeichert: /SendenAn/…"), and the reason if something went wrong.
+- 🏷️ The file name comes from the picture address. If the extension is missing, it is added from the image type: **PNG, JPG, GIF, WebP, SVG, BMP**. Without a usable name the file is called `bild-<timestamp>`.
+- ☁️ The upload goes **straight via WebDAV** into your Nextcloud files, without a detour through the downloads folder.
+
+### ⚙️ Settings
+
+| Setting | Meaning |
+|---|---|
+| Display name | shown in the right-click menu |
+| Nextcloud address, user name | your own server |
+| App password | a separate Nextcloud app password you can revoke at any time |
+| Target folder | default **SendenAn**, created automatically when needed |
+| Test connection | checks your details |
+| Theme | **Dark** and **Light** |
+| Backup | export and import connection and theme as a file, app password only if you want |
+
+### 📋 Key facts
+
+| | |
+|---|---|
+| Browser | Firefox 140 or later, Firefox for Android 142 or later |
+| Server | your own Nextcloud |
+| Interface | German |
+| Help | built-in guide including setting up the app password |
+
+### 🤝 Working with other GLX programs
+
+- 🔑 **GLX Passwords** connects to the same Nextcloud, also with its own app password. You set up both add-ons the same way.
+
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Requirements
 
 - Firefox

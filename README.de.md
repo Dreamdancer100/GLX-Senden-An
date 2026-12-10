@@ -56,6 +56,52 @@ Einstellungen lassen sich exportieren und importieren, praktisch für eine Neuin
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 Was steckt drin
+
+Stand: Version **0.1.5**.
+
+### 🖼️ Bild senden
+
+- 🖱️ Rechtsklick auf ein Bild im Browser → **„Senden an <Anzeigename>“**. Den Anzeigenamen legst du selbst fest (z. B. „GLX-Cloud“), Standard ist „Nextcloud“.
+- 🪟 Es öffnet sich ein kleines **Sende-Fenster**:
+  - 📂 Ordner deiner Nextcloud durchblättern, mit **↑** eine Ebene höher, mit **/** zum Hauptordner
+  - ✏️ **Dateinamen** vor dem Senden ändern
+  - 📤 „Senden“ legt das Bild in den gerade geöffneten Ordner
+- ⚠️ Gibt es die Datei dort schon, fragt das Fenster nach: **Überschreiben**, **Neu speichern** (mit fortlaufender Nummer, z. B. `bild (1).jpg`) oder **Abbrechen**.
+- 🔔 Eine **Benachrichtigung** zeigt, wo das Bild gelandet ist („Gespeichert: /SendenAn/…“), bei Fehlern mit Grund.
+- 🏷️ Der Dateiname kommt aus der Bildadresse. Fehlt die Endung, wird sie aus dem Bildtyp ergänzt: **PNG, JPG, GIF, WebP, SVG, BMP**. Ohne brauchbaren Namen heißt die Datei `bild-<Zeitstempel>`.
+- ☁️ Hochgeladen wird **direkt per WebDAV** in deine Nextcloud-Dateien, ohne Umweg über den Download-Ordner.
+
+### ⚙️ Einstellungen
+
+| Einstellung | Bedeutung |
+|---|---|
+| Anzeigename | erscheint im Rechtsklick-Menü |
+| Nextcloud-Adresse, Benutzername | dein eigener Server |
+| App-Passwort | eigenes Nextcloud-App-Passwort, jederzeit einzeln widerrufbar |
+| Zielordner | Standard **SendenAn**, wird bei Bedarf automatisch angelegt |
+| Verbindung testen | prüft die Angaben |
+| Design | **Dark** und **Light** |
+| Sichern | Verbindung und Design als Datei exportieren und importieren, App-Passwort nur auf Wunsch |
+
+### 📋 Eckdaten
+
+| | |
+|---|---|
+| Browser | Firefox ab 140, Firefox für Android ab 142 |
+| Server | eigene Nextcloud |
+| Oberfläche | Deutsch |
+| Hilfe | eingebaute Anleitung inkl. Einrichtung des App-Passworts |
+
+### 🤝 Zusammenspiel mit anderen GLX Programmen
+
+- 🔑 **GLX Passwords** verbindet sich mit derselben Nextcloud, ebenfalls über ein eigenes App-Passwort. Beide Add-ons richtest du auf dieselbe Weise ein.
+
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Systemanforderungen
 
 - Firefox
