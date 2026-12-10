@@ -109,9 +109,9 @@ Stand: Version **0.1.5**.
 
 ---
 
-## 🧪 Testzeitraum & Lizenz
+## 🆓 Kostenlos
 
-Kostenlos.
+Kostenlos, ohne Testzeitraum und ohne Lizenzkauf.
 
 ---
 
